@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ هومز - فندق للكلاب في هونغ كونغ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Accessibility Controls -->
+    <div class="accessibility-controls">
+        <button class="access-btn" id="translateBtn" title="Translate">
+            <span class="access-icon">🌐</span>
+            <span class="access-text">EN</span>
+        </button>
+        <button class="access-btn" id="fontIncreaseBtn" title="Increase Font">
+            <span class="access-icon">A+</span>
+        </button>
+        <button class="access-btn" id="fontDecreaseBtn" title="Decrease Font">
+            <span class="access-icon">A-</span>
+        </button>
+        <button class="access-btn" id="speakBtn" title="Text to Speech">
+            <span class="access-icon">🔊</span>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2 data-translate="logo-title">لوفينغ هومز</h2>
+                <p data-translate="logo-subtitle">فندق الكلاب الفاخر</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-translate="nav-home">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link" data-translate="nav-about">من نحن</a></li>
+                <li><a href="#facilities" class="nav-link" data-translate="nav-facilities">المرافق</a></li>
+                <li><a href="#packages" class="nav-link" data-translate="nav-packages">الباقات</a></li>
+                <li><a href="#gallery" class="nav-link" data-translate="nav-gallery">معرض الصور</a></li>
+                <li><a href="#contact" class="nav-link" data-translate="nav-contact">اتصل بنا</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Screen -->
+    <section id="home" class="screen active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 data-translate="hero-title">مرحباً في لوفينغ هومز</h1>
+                <p data-translate="hero-subtitle">فندق الكلاب الفاخر في هونغ كونغ</p>
+                <p data-translate="hero-description">نقدم رعاية استثنائية ومرافق عالمية لمحبوبك</p>
+                <button class="cta-button" onclick="scrollToSection('contact')" data-translate="hero-cta">احجز الآن</button>
+            </div>
+            <div class="hero-features">
+                <div class="feature-card">
+                    <h3 data-translate="feature-rooms-title">🏠 غرف فاخرة</h3>
+                    <p data-translate="feature-rooms-desc">تدفئة وتبريد تحت الأرضية وتلفزيون</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-translate="feature-outdoor-title">🌿 مراعي آمنة</h3>
+                    <p data-translate="feature-outdoor-desc">مساحات خارجية آمنة للعب والتمرين</p>
+                </div>
+                <div class="feature-card">
+                    <h3 data-translate="feature-transport-title">🚗 خدمة التوصيل</h3>
+                    <p data-translate="feature-transport-desc">نقل من وإلى المكان</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Screen -->
+    <section id="about" class="screen">
+        <div class="container">
+            <h2 data-translate="about-title">من نحن</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-translate="about-text1">لوفينغ هومز هو فندق للكلاب يقع في هونغ كونغ، متخصص في تقديم خدمات رعاية فائقة الجودة للكلاب. شهدت الشركة مؤخرًا زيادة في الطلب على المرافق والمنتجات التي تقدمها، ونسعى دائماً لتلبية احتياجات عملائنا.</p>
+                    <p data-translate="about-text2">نحن نؤمن بأن كل كلب يستقبل الرعاية والحب الذي يستحقه، وهذا هو ما يدفعنا لتقديم أفضل الخدمات والمرافق في هونغ كونغ.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3 data-translate="stat-years">10+</h3>
+                            <p data-translate="stat-years-label">سنوات خبرة</p>
+                        </div>
+                        <div class="stat">
+                            <h3 data-translate="stat-clients">1000+</h3>
+                            <p data-translate="stat-clients-label">عميل سعيد</p>
+                        </div>
+                        <div class="stat">
+                            <h3 data-translate="stat-service">24/7</h3>
+                            <p data-translate="stat-service-label">خدمة بيطرية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Screen -->
+    <section id="facilities" class="screen">
+        <div class="container">
+            <h2 data-translate="facilities-title">مرافقنا</h2>
+            <div class="facilities-grid">
+                <div class="facility-card">
+                    <div class="facility-icon">💇</div>
+                    <h3 data-translate="facility-grooming-title">صالة للحلاقة ومنتجع</h3>
+                    <p data-translate="facility-grooming-desc">خدمات تجميل واسترخاء احترافية</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🏠</div>
+                    <h3 data-translate="facility-rooms-title">غرف مزودة بتدفئة/تبريد</h3>
+                    <p data-translate="facility-rooms-desc">تدفئة وتبريد تحت الأرضية وتلفزيون</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🚗</div>
+                    <h3 data-translate="facility-transport-title">خدمة التوصيل</h3>
+                    <p data-translate="facility-transport-desc">نقل "من وإلى المكان"</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🌳</div>
+                    <h3 data-translate="facility-outdoor-title">مراعي خارجية آمنة</h3>
+                    <p data-translate="facility-outdoor-desc">مساحات آمنة للعب والتمرين</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🏥</div>
+                    <h3 data-translate="facility-vet-title">خدمات بيطرية</h3>
+                    <p data-translate="facility-vet-desc">متاحة على مدار 24 ساعة</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">👁️</div>
+                    <h3 data-translate="facility-monitoring-title">مراقبة الحيوانات الأليفة</h3>
+                    <p data-translate="facility-monitoring-desc">مراقبة مستمرة على مدار الساعة</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🚶</div>
+                    <h3 data-translate="facility-walking-title">التمشية في الغابات</h3>
+                    <p data-translate="facility-walking-desc">جولات مشي طبيعية</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🌱</div>
+                    <h3 data-translate="facility-grass-title">مساحة عشب خاصة</h3>
+                    <p data-translate="facility-grass-desc">مناطق لعب مخصصة</p>
+                </div>
+                <div class="facility-card">
+                    <div class="facility-icon">🏸</div>
+                    <h3 data-translate="facility-indoor-title">حظيرة لعب داخلية</h3>
+                    <p data-translate="facility-indoor-desc">مناطق لعب آمنة داخلية</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Screen -->
+    <section id="packages" class="screen">
+        <div class="container">
+            <h2 data-translate="packages-title">باقاتنا</h2>
+            <div class="packages-grid">
+                <div class="package-card classic">
+                    <h3 data-translate="package-classic-title">باقة كلاسيكية</h3>
+                    <div class="price" data-translate="package-classic-price">من HKD 200/يوم</div>
+                    <ul class="features">
+                        <li data-translate="package-classic-feature1">✓ المشي ثلاث مرات يومياً</li>
+                        <li data-translate="package-classic-feature2">✓ ممارسة ثلاثة أنشطة يومياً</li>
+                        <li data-translate="package-classic-feature3">✓ حظيرة لعب داخلية</li>
+                        <li data-translate="package-classic-feature4">✓ منطقة للاسترخاء</li>
+                        <li data-translate="package-classic-feature5">✓ جلسة حلاقة وتنظيف</li>
+                    </ul>
+                    <button class="package-btn" data-translate="package-select-btn">اختر الباقة</button>
+                </div>
+                
+                <div class="package-card premium">
+                    <div class="badge" data-translate="package-popular">الأكثر شعبية</div>
+                    <h3 data-translate="package-premium-title">باقة مميزة</h3>
+                    <div class="price" data-translate="package-premium-price">من HKD 350/يوم</div>
+                    <ul class="features">
+                        <li data-translate="package-premium-feature1">✓ المشي أربع مرات يومياً</li>
+                        <li data-translate="package-premium-feature2">✓ ممارسة أربعة أنشطة يومياً</li>
+                        <li data-translate="package-premium-feature3">✓ مساحة عشب خاصة</li>
+                        <li data-translate="package-premium-feature4">✓ تحديثات وصور يومية</li>
+                        <li data-translate="package-premium-feature5">✓ مكافآت حسب الاتفاق</li>
+                    </ul>
+                    <button class="package-btn" data-translate="package-select-btn">اختر الباقة</button>
+                </div>
+                
+                <div class="package-card basic">
+                    <h3 data-translate="package-basic-title">باقة اليوم</h3>
+                    <div class="price" data-translate="package-basic-price">من HKD 150/يوم</div>
+                    <ul class="features">
+                        <li data-translate="package-basic-feature1">✓ المشي مرتين يومياً</li>
+                        <li data-translate="package-basic-feature2">✓ منطقة لعب خارجية</li>
+                        <li data-translate="package-basic-feature3">✓ مسار الرشاقة</li>
+                        <li data-translate="package-basic-feature4">✓ حفر حفرة في الرمل</li>
+                    </ul>
+                    <button class="package-btn" data-translate="package-select-btn">اختر الباقة</button>
+                </div>
+            </div>
+            <div class="custom-package">
+                <h3 data-translate="custom-package-title">باقات مخصصة</h3>
+                <p data-translate="custom-package-desc">تتوفر حزم مخصصة للإقامات الطويلة أو للكلاب ذات المتطلبات الإضافية. يجب على العملاء الاتصال بالشركة لترتيب أي حزم مخصصة.</p>
+                <button class="contact-btn" onclick="scrollToSection('contact')" data-translate="custom-package-btn">اطلب باقة مخصصة</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Screen -->
+    <section id="gallery" class="screen">
+        <div class="container">
+            <h2 data-translate="gallery-title">معرض الصور</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://wallpaperaccess.com/full/2470942.jpg" alt="كلاب سعيدة في لوفينغ هومز" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://th.bing.com/th/id/OIP.yIV8YCRR6qbGh1-AcEXiagHaEo?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="مرافق لوفينغ هومز" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://tse4.mm.bing.net/th/id/OIP.6GC84EmLZEolCJhelFtWDwHaEA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="غرف فاخرة" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://th.bing.com/th/id/R.27b719b9e51a024110fe30a976d7926b?rik=kqFIt0lQvn3Xsw&pid=ImgRaw&r=0" alt="مناطق لعب" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://th.bing.com/th/id/R.c7d25217da2adc80d5ff15198e606d61?rik=3qKULDnRZsl%2bWA&pid=ImgRaw&r=0" alt="خدمات بيطرية" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.Q1Dof44-W1HZE7bMn6WV4gHaE7?w=780&h=519&rs=1&pid=ImgDetMain&o=7&rm=3" alt="صالة الحلاقة" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Screen -->
+    <section id="contact" class="screen">
+        <div class="container">
+            <h2 data-translate="contact-title">اتصل بنا</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-translate="contact-info-title">معلومات الاتصال</h3>
+                    <div class="contact-item">
+                        <strong data-translate="contact-address-label">📍 العنوان:</strong>
+                        <p data-translate="contact-address">هونغ كونغ، الصين</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong data-translate="contact-phone-label">📞 الهاتف:</strong>
+                        <p data-translate="contact-phone">+852 1234 5678</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong data-translate="contact-email-label">📧 البريد الإلكتروني:</strong>
+                        <p data-translate="contact-email">info@lovinghomes.hk</p>
+                    </div>
+                    <div class="contact-item">
+                        <strong data-translate="contact-hours-label">🕐 ساعات العمل:</strong>
+                        <p data-translate="contact-hours">24/7 - خدمة على مدار الساعة</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 data-translate="contact-form-title">أرسل لنا رسالة</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" data-translate="form-name-label">الاسم</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-translate="form-email-label">البريد الإلكتروني</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-translate="form-phone-label">الهاتف</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-translate="form-message-label">الرسالة</label>
+                            <textarea id="message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" data-translate="form-submit-btn">إرسال الرسالة</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+    <div class="container">
+        <div class="footer-content">
+            <p data-translate="footer-text">© 2026 لوفينغ هومز - جميع الحقوق محفوظة</p>
+            <div class="footer-links">
+                <a href="#" data-translate="footer-privacy">سياسة الخصوصية</a>
+                <a href="#" data-translate="footer-terms">الشروط والأحكام</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
